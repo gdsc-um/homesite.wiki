@@ -99,3 +99,30 @@ Dan konten berlanjut seterusnya......
 ***
 
 ## Tata Cara Unggah Artikel
+
+Proses unggah artikel akan dijelaskan dan diperagakan melalui web browser interface. Seharusnya tidak terlalu sulit untuk diikuti dan dipahami.
+
+1. Login ke akun Github milik pribadi
+2. Kunjungi repository [Situs web GDSC ](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject)
+3. Lakukan `fork` pada respitory dengan klik tombol fork
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/9c08621d-537b-4493-ae7e-9f6255c80e5d)
+4. Klik kolom owner, pilih `username` atau akun pribadi kalian, dan klik **Create Fork**
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/52a22a18-22ec-402c-af56-56f1ea6b3b48)
+5. Kalian akan diarahkan ke `remote copy` atau hasil fork dari repository utama. Masuklah pada folder `posts`
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/0792c5d8-80c9-4104-b5a8-7f7ae1bdfd81)
+6. Klik **Add File** pada pojok kanan atas, pilih `upload files` jika kaian telah memiliki file markdown yang telah kalian buat.
+7. Drag-n-Drop file kalian pada kotak yang disediakan atau kalian bisa memasukkan secara manual dengan klik **choose your files**
+8. Masukkan commit changes dengan format `feat(article): judul singkat` dan deskripsi dengan format:
+```
+judul: judul artikel
+author: nama pembuat artikel
+```
+9. Pada pilihan commit pilih `Commit directly to the main branch`. Lalu klik **Commit Changes**.
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/91213d12-0e4f-4596-bb65-5864015ef452)
+10. Setelah file terlah terunggah, buatlah sebuah `pull request` dengan cara klik Contribute, dan klik **Open Pull Request**
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/7acf3012-bbbe-4a4a-ac5c-ee9551e3c6a8)
+11. Kalian akan diarahkan pada laman Open Pull Request. Biarkan judul Pull Request tetap seperti apa adanya. Ubahlah deskripi sesuai dengan `commit description` yang sama pada saat proses unggah.
+![image](https://github.com/GDSC-UM-Indonesia/nextjs_finalproject/assets/14950309/3f2b9c3e-1802-4c38-aa09-105c0eec4020)
+12. Jika telah sesuai, klik **Create Pull Request**. Setelah pull request terbuat, mohon untuk memberikan kabar kepada tim technial untuk melakukan review dan pengecekan hingga proses merge
+13. Tunggu hingga proses review dan proses merging diselesaikan. Jika terdapat permintaan pengubahan, lakukan perubahan sesuai dengan instruksi tim technical.
+14. Selesai.
